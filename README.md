@@ -1,5 +1,5 @@
 # 💫 About Me:
- I am a 5th-semester Computer Science Engineering student with a strong interest in software development and emerging technologies.<br> Currently focused on learning Python and gaining a solid foundation in programming concepts.<br> Actively exploring OpenCV and the field of computer vision to enhance my practical skills and understanding of real-world applications.<br> Committed to continuous learning, building meaningful projects, and contributing to the developer community.
+ I am a 6th-semester Computer Science Engineering student with a strong interest in software development and emerging technologies.<br> Currently focused on learning Python and gaining a solid foundation in programming concepts.<br> Actively exploring OpenCV and the field of computer vision to enhance my practical skills and understanding of real-world applications.<br> Committed to continuous learning, building meaningful projects, and contributing to the developer community.
 
 
 ## 🌐 Socials:
